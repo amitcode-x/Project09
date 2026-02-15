@@ -15,4 +15,4 @@ class Topic(models.Model):
     topic_name = models.CharField(max_length=100, primary_key=True)
     name = models.CharField(validators=[check_for_m])
     email= models.EmailField()
-    mobile = models.CharField(max_length=10, validators=[RegexValidator('[6-9]\d{9}')])
+    mobile = models.CharField(max_length=10, validators=[RegexValidator('[6-9]\d{9}')])   
