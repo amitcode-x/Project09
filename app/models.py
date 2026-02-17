@@ -8,7 +8,7 @@ from django.forms import ValidationError
 def check_for_m(value):
     
     if value.lower()[0] =='m':
-        raise ValidationError('stated with m')
+        raise ValidationError('stated with m')     
 
 
 class Topic(models.Model):
